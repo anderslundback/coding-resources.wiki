@@ -16,7 +16,7 @@
 * [MIT: introduction to algorithms](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/)
 * [Goalkicker programming notes](http://goalkicker.com/)
 
-## Coding challanges/katas
+## Coding challenges/katas
 * [Leetcode](https://leetcode.com/)
 * [HackerRank](https://www.hackerrank.com/)
 * [Codewars](https://www.codewars.com/)
