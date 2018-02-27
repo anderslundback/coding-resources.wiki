@@ -2,6 +2,13 @@
 * [CodeCademy](http://codecademy.com/)
 * [Freecode camp](https://www.freecodecamp.org/)
 
+## Video lectures
+* [Frontend Masters](https://frontendmasters.com/)
+* [Udemy](https://www.udemy.com/)
+* [Udacity](https://www.udacity.com/)
+* [Pluralsight](https://www.pluralsight.com/)
+* [Treehouse](https://teamtreehouse.com)
+
 ## Interview prep and algorithms
 * [Cracking The Coding Interview](https://github.com/amilajack/reading/blob/master/Algorithms/Cracking%20the%20Coding%20Interview%2C%206th%20Edition.pdf)
 * [Interviewcake](https://www.interviewcake.com/)
