@@ -1,6 +1,6 @@
 ## Interactive courses
-* [CodeCademy](http://codecademy.com/)
-* [Freecode camp](https://www.freecodecamp.org/)
+* [Codecademy](http://codecademy.com/)
+* [FreeCodeCamp](https://www.freecodecamp.org/)
 
 ## Video lectures
 * [Frontend Masters](https://frontendmasters.com/)
