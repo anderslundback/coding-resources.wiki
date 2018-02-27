@@ -10,6 +10,7 @@
 * [Treehouse](https://teamtreehouse.com)
 * [Fun Fun Function](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
 * [Egghead.io](https://egghead.io/)
+* [A Cloud Guru](https://acloud.guru/)
 
 ## Interview prep and algorithms
 * [Cracking The Coding Interview](https://github.com/amilajack/reading/blob/master/Algorithms/Cracking%20the%20Coding%20Interview%2C%206th%20Edition.pdf)
