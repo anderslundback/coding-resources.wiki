@@ -1,1 +1,1 @@
-Please contribute more resources, add descriptions, though etc! 👍 
+Please contribute more resources, add descriptions, thoughts etc! 👍 
